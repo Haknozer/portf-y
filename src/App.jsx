@@ -426,11 +426,13 @@ function App() {
           {/* Aksiyon butonları */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-2">
             <button
+              onClick={() => scrollToSection('projects')}
               className="px-6 py-2.5 rounded-lg border border-sky-400/70 bg-gradient-to-r from-sky-500 via-sky-400 to-fuchsia-500 text-white text-sm md:text-base font-semibold shadow-[0_0_20px_rgba(56,189,248,0.35)] hover:from-sky-400 hover:via-sky-300 hover:to-fuchsia-400 transition-colors"
             >
               Projelerim
             </button>
             <button
+              onClick={() => scrollToSection('contact')}
               className="px-6 py-2.5 rounded-lg border border-slate-600/80 text-sm md:text-base font-semibold text-slate-200 hover:border-sky-500/80 hover:text-sky-300 transition-colors"
             >
               Benimle İletişime Geç
