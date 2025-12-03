@@ -27,6 +27,7 @@ import {
   SiSupabase,
   SiGooglecloud,
   SiLinkedin,
+  SiCsharp,
 } from 'react-icons/si'
 
 function App() {
@@ -73,6 +74,12 @@ function App() {
       title: 'REST API',
       icon: <HiServer />,
       iconColor: 'text-purple-400',
+    },
+    {
+      id: 'csharp',
+      title: 'C#',
+      icon: <SiCsharp />,
+      iconColor: 'text-violet-400',
     },
   ]
 
