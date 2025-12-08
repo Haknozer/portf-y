@@ -861,6 +861,41 @@ function App() {
                 </div>
               </div>
             </div>
+
+            {/* Toplu Taşımada Yoğunluk Takip Sistemi */}
+            <div className="border border-slate-800/70 rounded-xl bg-slate-900/60 p-6 md:p-8 hover:border-slate-600 hover:bg-slate-900/80 transition-all duration-200 group">
+              {/* Uygulama Görseli */}
+              <div className="mb-6 rounded-lg overflow-hidden flex items-center justify-center">
+                <div className="w-full h-48 bg-gradient-to-br from-purple-900/30 to-blue-900/30 rounded-xl flex items-center justify-center border border-slate-800/50">
+                  <HiEye className="text-6xl text-purple-400/50" />
+                </div>
+              </div>
+
+              {/* Uygulama Bilgileri */}
+              <div className="space-y-4">
+                <div>
+                  <h3 className="font-bold text-sky-400 text-xl md:text-2xl mb-2 group-hover:text-sky-300 transition-colors">
+                    Toplu Taşımada Yoğunluk Takip Sistemi
+                  </h3>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    Kişilerin binmek istedikleri otobüs/metro gibi toplu taşıma araçlarına binmeden önce yoğunluğu öğrenmelerini sağlayan görüntü işleme tabanlı sistem. YOLO algoritması kullanılarak gerçek zamanlı yoğunluk tespiti yapılır.
+                  </p>
+                </div>
+
+                {/* Teknolojiler */}
+                <div className="flex flex-wrap gap-2">
+                  <span className="px-3 py-1 bg-slate-800/70 text-slate-300 rounded-full text-xs font-medium">
+                    Görüntü İşleme
+                  </span>
+                  <span className="px-3 py-1 bg-slate-800/70 text-slate-300 rounded-full text-xs font-medium">
+                    YOLO
+                  </span>
+                  <span className="px-3 py-1 bg-slate-800/70 text-slate-300 rounded-full text-xs font-medium">
+                    Python
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
