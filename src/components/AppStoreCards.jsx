@@ -1,0 +1,126 @@
+import React from 'react'
+import { SiGithub } from 'react-icons/si'
+import { HiCode, HiExternalLink } from 'react-icons/hi'
+import { useLanguage } from '../context/LanguageContext'
+
+function AppStoreCards() {
+    const { t } = useLanguage()
+
+    const apps = [
+        {
+            id: 'masraf-takip',
+            name: 'Masraf Takip',
+            subtitle: t('apps.masraf_takip.subtitle'),
+            icon: '💰',
+            iconBg: 'from-yellow-400 to-orange-500',
+            technologies: ['Flutter', 'Firebase', 'Dart'],
+            githubUrl: 'https://github.com/Haknozer/Masraf-Takip',
+            image: '/masraf-takip.png'
+        },
+        {
+            id: 'ai-asistan',
+            name: 'AI Asistan',
+            subtitle: t('apps.ai_asistan.subtitle'),
+            icon: '🤖',
+            iconBg: 'from-purple-500 to-blue-500',
+            technologies: ['Flutter', 'Supabase', 'n8n', 'FastAPI'],
+            githubUrl: 'https://github.com/Haknozer/ai_assistan',
+            image: '/ai-asistan.png'
+        },
+        {
+            id: 'yogunluk-takip',
+            name: 'Yoğunluk Takip',
+            subtitle: t('apps.yogunluk_takip.subtitle'),
+            icon: '🚌',
+            iconBg: 'from-green-400 to-teal-500',
+            technologies: ['Python', 'YOLO', 'OpenCV'],
+            githubUrl: null,
+            image: null
+        }
+    ]
+
+    return (
+        <div className="grid md:grid-cols-3 gap-6">
+            {apps.map((app) => (
+                <div
+                    key={app.id}
+                    className="group relative bg-[#1c1c1e] border border-slate-700/50 rounded-2xl overflow-hidden hover:border-sky-500/30 hover:shadow-[0_0_30px_rgba(56,189,248,0.1)] transition-all duration-300 flex flex-col h-full"
+                >
+                    {/* Image / Icon Area */}
+                    <div className="h-48 w-full overflow-hidden relative">
+                        {app.image ? (
+                            <img
+                                src={app.image}
+                                alt={app.name}
+                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        ) : (
+                            <div className={`w-full h-full bg-gradient-to-br ${app.iconBg} flex items-center justify-center`}>
+                                <div className="text-6xl drop-shadow-lg">
+                                    {app.icon}
+                                </div>
+                            </div>
+                        )}
+
+                        {/* Overlay Gradient */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#1c1c1e] to-transparent opacity-80" />
+                    </div>
+
+                    {/* Content Section */}
+                    <div className="p-6 flex-1 flex flex-col -mt-12 relative z-10">
+                        <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${app.iconBg} p-0.5 shadow-lg mb-4`}>
+                            <div className="w-full h-full bg-[#1c1c1e] rounded-[10px] flex items-center justify-center text-xl">
+                                {app.icon}
+                            </div>
+                        </div>
+
+                        <h3 className="text-xl font-bold text-white mb-2 group-hover:text-sky-400 transition-colors">
+                            {app.name}
+                        </h3>
+
+                        <p className="text-slate-400 text-sm leading-relaxed mb-6 flex-1">
+                            {app.subtitle}
+                        </p>
+
+                        {/* Technologies */}
+                        <div className="mb-6">
+                            <div className="flex flex-wrap gap-2">
+                                {app.technologies.map((tech, i) => (
+                                    <span
+                                        key={i}
+                                        className="text-xs font-medium text-slate-300 bg-slate-800/80 px-2.5 py-1 rounded-md border border-slate-700/50"
+                                    >
+                                        {tech}
+                                    </span>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Footer / Link */}
+                        <div className="pt-4 border-t border-slate-700/50 mt-auto">
+                            {app.githubUrl ? (
+                                <a
+                                    href={app.githubUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center justify-center gap-2 w-full py-2.5 bg-slate-800/50 hover:bg-sky-500/10 border border-slate-700 hover:border-sky-500/50 rounded-xl text-slate-300 hover:text-sky-400 transition-all duration-300 text-sm font-medium group/btn"
+                                >
+                                    <SiGithub className="text-lg" />
+                                    <span>{t('apps.view_github')}</span>
+                                    <HiExternalLink className="group-hover/btn:translate-x-1 transition-transform" />
+                                </a>
+                            ) : (
+                                <div className="flex items-center justify-center gap-2 w-full py-2.5 bg-slate-800/30 border border-slate-700/30 rounded-xl text-slate-500 text-sm font-medium cursor-not-allowed">
+                                    <HiCode className="text-lg" />
+                                    <span>{t('apps.private_project')}</span>
+                                </div>
+                            )}
+                        </div>
+                    </div>
+                </div>
+            ))}
+        </div>
+    )
+}
+
+export default AppStoreCards
