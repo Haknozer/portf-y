@@ -590,9 +590,12 @@ function PortfolioContent() {
   )
 }
 
+import GhostAI from './components/GhostAI'
+
 function App() {
   return (
     <LanguageProvider>
+      <GhostAI />
       <PortfolioContent />
     </LanguageProvider>
   )

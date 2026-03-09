@@ -44,6 +44,7 @@ const translations = {
       badge_concept: 'Konsept',
       private_project: 'Özel Proje',
       view_github: "GitHub'da Görüntüle",
+      view_store: "Mağazada Görüntüle",
       masraf_takip: {
         subtitle: 'Grup Harcama Yönetimi',
         desc: 'Grup bazlı harcama yönetimi ve borç-alacak takibi. Firebase backend ile MVC mimarisi.'
@@ -55,6 +56,10 @@ const translations = {
       yogunluk_takip: {
         subtitle: 'Toplu Taşıma Yoğunluk Tespiti',
         desc: 'YOLO algoritması ile gerçek zamanlı toplu taşıma yoğunluk tespiti sistemi.'
+      },
+      ghost_ai: {
+        subtitle: 'AI Destekli Kopya Eklentisi',
+        desc: 'Ekrandaki herhangi bir metni veya kodu Alt+A ile seçip anında AI analizi almanızı sağlayan tarayıcı yardımcısı.'
       }
     },
     projects: {
@@ -149,6 +154,7 @@ const translations = {
       badge_concept: 'Concept',
       private_project: 'Private Project',
       view_github: 'View on GitHub',
+      view_store: 'View on Store',
       masraf_takip: {
         subtitle: 'Group Expense Management',
         desc: 'Group-based expense management and debt tracking. MVC architecture with Firebase backend.'
@@ -160,6 +166,10 @@ const translations = {
       yogunluk_takip: {
         subtitle: 'Public Transport Density Detection',
         desc: 'Real-time density detection system using YOLO algorithm.'
+      },
+      ghost_ai: {
+        subtitle: 'AI-Powered Assistant Extension',
+        desc: 'Browser assistant that lets you select any text or code on screen with Alt+A for instant AI analysis.'
       }
     },
     projects: {

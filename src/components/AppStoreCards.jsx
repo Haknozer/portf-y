@@ -1,6 +1,7 @@
 import React from 'react'
 import { SiGithub } from 'react-icons/si'
-import { HiCode, HiExternalLink } from 'react-icons/hi'
+import { HiCode, HiExternalLink, HiTag } from 'react-icons/hi'
+import { MdOutlineStorefront } from 'react-icons/md'
 import { useLanguage } from '../context/LanguageContext'
 
 function AppStoreCards() {
@@ -36,6 +37,16 @@ function AppStoreCards() {
             technologies: ['Python', 'YOLO', 'OpenCV'],
             githubUrl: null,
             image: null
+        },
+        {
+            id: 'ghost-ai',
+            name: 'Ghost AI',
+            subtitle: t('apps.ghost_ai.subtitle'),
+            icon: '👻',
+            iconBg: 'from-sky-400 to-blue-600',
+            technologies: ['React', 'Gemini API', 'Chrome Extension'],
+            storeUrl: 'https://chromewebstore.google.com/detail/ghost-ai/ofeoiehecmpoboipjgjhhloipnpnejnj?hl=tr',
+            image: '/ghost_ai.png'
         }
     ]
 
@@ -98,7 +109,18 @@ function AppStoreCards() {
 
                         {/* Footer / Link */}
                         <div className="pt-4 border-t border-slate-700/50 mt-auto">
-                            {app.githubUrl ? (
+                            {app.storeUrl ? (
+                                <a
+                                    href={app.storeUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center justify-center gap-2 w-full py-2.5 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 hover:border-sky-500/50 rounded-xl text-sky-400 hover:text-sky-300 transition-all duration-300 text-sm font-medium group/btn"
+                                >
+                                    <MdOutlineStorefront className="text-lg" />
+                                    <span>{t('apps.view_store')}</span>
+                                    <HiExternalLink className="group-hover/btn:translate-x-1 transition-transform" />
+                                </a>
+                            ) : app.githubUrl ? (
                                 <a
                                     href={app.githubUrl}
                                     target="_blank"
