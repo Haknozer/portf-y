@@ -45,6 +45,15 @@ const translations = {
       private_project: 'Özel Proje',
       view_github: "GitHub'da Görüntüle",
       view_store: "Mağazada Görüntüle",
+      view_play: "Google Play'den İndir",
+      cuber_crash: {
+        subtitle: '3B Küp Eşleştirme Bulmacası',
+        desc: '5x5x5 küpün katmanlarını çevirip aynı renkten 5+ bloğu eşleştirdiğin, zincirleme kombolu 3B zeka oyunu.'
+      },
+      photofly: {
+        subtitle: 'Konum Tabanlı Fotoğraf Keşif Oyunu',
+        desc: 'Fotoğrafını kağıt uçağa katlayıp gerçek dünya haritasında fırlat; yakınına inen fotoğrafları bul ve topla.'
+      },
       masraf_takip: {
         subtitle: 'Grup Harcama Yönetimi',
         desc: 'Grup bazlı harcama yönetimi ve borç-alacak takibi. Firebase backend ile MVC mimarisi.'
@@ -155,6 +164,15 @@ const translations = {
       private_project: 'Private Project',
       view_github: 'View on GitHub',
       view_store: 'View on Store',
+      view_play: 'Get it on Google Play',
+      cuber_crash: {
+        subtitle: '3D Cube Matching Puzzle',
+        desc: 'A 3D puzzle game where you rotate the layers of a 5x5x5 cube to match 5+ same-colored blocks and trigger chain combos.'
+      },
+      photofly: {
+        subtitle: 'Location-Based Photo Exploration Game',
+        desc: 'Fold your photo into a paper plane and launch it across the real-world map; find and collect photos that land near you.'
+      },
       masraf_takip: {
         subtitle: 'Group Expense Management',
         desc: 'Group-based expense management and debt tracking. MVC architecture with Firebase backend.'

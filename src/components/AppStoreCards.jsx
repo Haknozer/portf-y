@@ -1,5 +1,5 @@
 import React from 'react'
-import { SiGithub } from 'react-icons/si'
+import { SiGithub, SiGoogleplay } from 'react-icons/si'
 import { HiCode, HiExternalLink, HiTag } from 'react-icons/hi'
 import { MdOutlineStorefront } from 'react-icons/md'
 import { useLanguage } from '../context/LanguageContext'
@@ -8,6 +8,28 @@ function AppStoreCards() {
     const { t } = useLanguage()
 
     const apps = [
+        {
+            id: 'cuber-crash',
+            name: 'Cuber Crash',
+            subtitle: t('apps.cuber_crash.subtitle'),
+            icon: '🧊',
+            iconImage: '/cuber-crash-icon.png',
+            iconBg: 'from-violet-500 to-indigo-700',
+            technologies: ['React', 'Three.js', 'Capacitor', 'Firebase'],
+            playUrl: 'https://play.google.com/store/apps/details?id=com.hozer.cubercrash',
+            image: '/cuber-crash.png'
+        },
+        {
+            id: 'photofly',
+            name: 'PhotoFly',
+            subtitle: t('apps.photofly.subtitle'),
+            icon: '✈️',
+            iconImage: '/photofly-icon.png',
+            iconBg: 'from-sky-400 to-yellow-400',
+            technologies: ['Flutter', 'FastAPI', 'PostGIS'],
+            playUrl: 'https://play.google.com/store/apps/details?id=com.hozer.photofly',
+            image: '/photofly.png'
+        },
         {
             id: 'masraf-takip',
             name: 'Masraf Takip',
@@ -80,8 +102,12 @@ function AppStoreCards() {
                     {/* Content Section */}
                     <div className="p-6 flex-1 flex flex-col -mt-12 relative z-10">
                         <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${app.iconBg} p-0.5 shadow-lg mb-4`}>
-                            <div className="w-full h-full bg-[#1c1c1e] rounded-[10px] flex items-center justify-center text-xl">
-                                {app.icon}
+                            <div className="w-full h-full bg-[#1c1c1e] rounded-[10px] flex items-center justify-center text-xl overflow-hidden">
+                                {app.iconImage ? (
+                                    <img src={app.iconImage} alt="" className="w-full h-full object-cover" />
+                                ) : (
+                                    app.icon
+                                )}
                             </div>
                         </div>
 
@@ -109,7 +135,18 @@ function AppStoreCards() {
 
                         {/* Footer / Link */}
                         <div className="pt-4 border-t border-slate-700/50 mt-auto">
-                            {app.storeUrl ? (
+                            {app.playUrl ? (
+                                <a
+                                    href={app.playUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center justify-center gap-2 w-full py-2.5 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 hover:border-emerald-500/50 rounded-xl text-emerald-400 hover:text-emerald-300 transition-all duration-300 text-sm font-medium group/btn"
+                                >
+                                    <SiGoogleplay className="text-base" />
+                                    <span>{t('apps.view_play')}</span>
+                                    <HiExternalLink className="group-hover/btn:translate-x-1 transition-transform" />
+                                </a>
+                            ) : app.storeUrl ? (
                                 <a
                                     href={app.storeUrl}
                                     target="_blank"
