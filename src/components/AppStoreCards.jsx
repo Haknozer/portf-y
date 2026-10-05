@@ -31,6 +31,28 @@ function AppStoreCards() {
             image: '/photofly.png'
         },
         {
+            id: 'chefs-journey',
+            name: "Chef's Journey",
+            subtitle: t('apps.chefs_journey.subtitle'),
+            icon: '👨‍🍳',
+            iconImage: '/chefs-journey-icon.png',
+            iconBg: 'from-orange-400 to-amber-600',
+            technologies: ['Unity', 'C#', 'LevelPlay', 'Unity IAP'],
+            closedTesting: true,
+            image: '/chefs-journey.jpg'
+        },
+        {
+            id: 'catch-and-cook',
+            name: 'Catch & Cook',
+            subtitle: t('apps.catch_and_cook.subtitle'),
+            icon: '🎣',
+            iconImage: '/catch-and-cook-icon.png',
+            iconBg: 'from-sky-400 to-green-600',
+            technologies: ['Unity', 'C#', 'URP', 'Blender'],
+            closedTesting: true,
+            image: '/catch-and-cook.png'
+        },
+        {
             id: 'masraf-takip',
             name: 'Masraf Takip',
             subtitle: t('apps.masraf_takip.subtitle'),
@@ -146,6 +168,11 @@ function AppStoreCards() {
                                     <span>{t('apps.view_play')}</span>
                                     <HiExternalLink className="group-hover/btn:translate-x-1 transition-transform" />
                                 </a>
+                            ) : app.closedTesting ? (
+                                <div className="flex items-center justify-center gap-2 w-full py-2.5 bg-amber-500/10 border border-amber-500/30 rounded-xl text-amber-400 text-sm font-medium cursor-default">
+                                    <SiGoogleplay className="text-base" />
+                                    <span>{t('apps.closed_testing')}</span>
+                                </div>
                             ) : app.storeUrl ? (
                                 <a
                                     href={app.storeUrl}

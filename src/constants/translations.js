@@ -54,6 +54,15 @@ const translations = {
         subtitle: 'Konum Tabanlı Fotoğraf Keşif Oyunu',
         desc: 'Fotoğrafını kağıt uçağa katlayıp gerçek dünya haritasında fırlat; yakınına inen fotoğrafları bul ve topla.'
       },
+      closed_testing: 'Google Play · Kapalı Testte',
+      chefs_journey: {
+        subtitle: 'Dünya Mutfağı Yemek Oyunu',
+        desc: 'Dünya küresinde rota seçip 10 mutfaktan 200 yemeği pişirdiğin, günlük bulmaca modlu hızlı mutfak oyunu.'
+      },
+      catch_and_cook: {
+        subtitle: 'Idle Balık Restoranı Oyunu',
+        desc: 'Balıkçılar balık tutar, aşçılar pişirip servis eder; istasyon ve personel yükselterek sahil restoranını büyüttüğün low-poly idle oyun.'
+      },
       masraf_takip: {
         subtitle: 'Grup Harcama Yönetimi',
         desc: 'Grup bazlı harcama yönetimi ve borç-alacak takibi. Firebase backend ile MVC mimarisi.'
@@ -172,6 +181,15 @@ const translations = {
       photofly: {
         subtitle: 'Location-Based Photo Exploration Game',
         desc: 'Fold your photo into a paper plane and launch it across the real-world map; find and collect photos that land near you.'
+      },
+      closed_testing: 'Google Play · Closed Testing',
+      chefs_journey: {
+        subtitle: 'World Cuisine Cooking Game',
+        desc: 'A fast kitchen game where you pick your route on a globe and cook 200 dishes from 10 cuisines, with a daily puzzle mode.'
+      },
+      catch_and_cook: {
+        subtitle: 'Idle Fish Restaurant Game',
+        desc: 'A low-poly idle game where fishers catch, chefs cook and serve, and you grow a seaside restaurant by upgrading stations and staff.'
       },
       masraf_takip: {
         subtitle: 'Group Expense Management',
