@@ -13,44 +13,44 @@ function AppStoreCards() {
             name: 'Cuber Crash',
             subtitle: t('apps.cuber_crash.subtitle'),
             icon: '🧊',
-            iconImage: '/cuber-crash-icon.png',
+            iconImage: `${import.meta.env.BASE_URL}cuber-crash-icon.png`,
             iconBg: 'from-violet-500 to-indigo-700',
             technologies: ['React', 'Three.js', 'Capacitor', 'Firebase'],
             playUrl: 'https://play.google.com/store/apps/details?id=com.hozer.cubercrash',
-            image: '/cuber-crash.png'
+            image: `${import.meta.env.BASE_URL}cuber-crash.png`
         },
         {
             id: 'photofly',
             name: 'PhotoFly',
             subtitle: t('apps.photofly.subtitle'),
             icon: '✈️',
-            iconImage: '/photofly-icon.png',
+            iconImage: `${import.meta.env.BASE_URL}photofly-icon.png`,
             iconBg: 'from-sky-400 to-yellow-400',
             technologies: ['Flutter', 'FastAPI', 'PostGIS'],
             playUrl: 'https://play.google.com/store/apps/details?id=com.hozer.photofly',
-            image: '/photofly.png'
+            image: `${import.meta.env.BASE_URL}photofly.png`
         },
         {
             id: 'chefs-journey',
             name: "Chef's Journey",
             subtitle: t('apps.chefs_journey.subtitle'),
             icon: '👨‍🍳',
-            iconImage: '/chefs-journey-icon.png',
+            iconImage: `${import.meta.env.BASE_URL}chefs-journey-icon.png`,
             iconBg: 'from-orange-400 to-amber-600',
             technologies: ['Unity', 'C#', 'LevelPlay', 'Unity IAP'],
             closedTesting: true,
-            image: '/chefs-journey.jpg'
+            image: `${import.meta.env.BASE_URL}chefs-journey.jpg`
         },
         {
             id: 'catch-and-cook',
             name: 'Catch & Cook',
             subtitle: t('apps.catch_and_cook.subtitle'),
             icon: '🎣',
-            iconImage: '/catch-and-cook-icon.png',
+            iconImage: `${import.meta.env.BASE_URL}catch-and-cook-icon.png`,
             iconBg: 'from-sky-400 to-green-600',
             technologies: ['Unity', 'C#', 'URP', 'Blender'],
             closedTesting: true,
-            image: '/catch-and-cook.png'
+            image: `${import.meta.env.BASE_URL}catch-and-cook.png`
         },
         {
             id: 'masraf-takip',
@@ -60,7 +60,7 @@ function AppStoreCards() {
             iconBg: 'from-yellow-400 to-orange-500',
             technologies: ['Flutter', 'Firebase', 'Dart'],
             githubUrl: 'https://github.com/Haknozer/Masraf-Takip',
-            image: '/masraf-takip.png'
+            image: `${import.meta.env.BASE_URL}masraf-takip.png`
         },
         {
             id: 'ai-asistan',
@@ -70,7 +70,7 @@ function AppStoreCards() {
             iconBg: 'from-purple-500 to-blue-500',
             technologies: ['Flutter', 'Supabase', 'n8n', 'FastAPI'],
             githubUrl: 'https://github.com/Haknozer/ai_assistan',
-            image: '/ai-asistan.png'
+            image: `${import.meta.env.BASE_URL}ai-asistan.png`
         },
         {
             id: 'yogunluk-takip',
@@ -90,7 +90,7 @@ function AppStoreCards() {
             iconBg: 'from-sky-400 to-blue-600',
             technologies: ['React', 'Gemini API', 'Chrome Extension'],
             storeUrl: 'https://chromewebstore.google.com/detail/ghost-ai/ofeoiehecmpoboipjgjhhloipnpnejnj?hl=tr',
-            image: '/ghost_ai.png'
+            image: `${import.meta.env.BASE_URL}ghost_ai.png`
         }
     ]
 
