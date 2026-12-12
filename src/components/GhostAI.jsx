@@ -226,7 +226,7 @@ const GhostAI = () => {
                             <div className="flex items-center gap-3">
                                 <div className="relative">
                                     <div className="w-8 h-8 rounded-lg overflow-hidden border border-sky-500/30 shadow-[0_0_10px_rgba(56,189,248,0.2)]">
-                                        <img src="/ghost_ai.png" alt="Ghost AI" className="w-full h-full object-cover" />
+                                        <img src={`${import.meta.env.BASE_URL}ghost_ai.png`} alt="Ghost AI" className="w-full h-full object-cover" />
                                     </div>
                                     <motion.div
                                         animate={{ opacity: [0.1, 0.3, 0.1] }}
@@ -298,7 +298,7 @@ const GhostAI = () => {
                             <div className="relative z-10">
                                 <div className="flex items-center gap-4 mb-8">
                                     <div className="w-14 h-14 bg-gradient-to-br from-sky-400 to-sky-600 rounded-2xl flex items-center justify-center shadow-lg shadow-sky-500/20 overflow-hidden">
-                                        <img src="/ghost_ai.png" alt="Ghost AI" className="w-full h-full object-cover" />
+                                        <img src={`${import.meta.env.BASE_URL}ghost_ai.png`} alt="Ghost AI" className="w-full h-full object-cover" />
                                     </div>
                                     <div>
                                         <h3 className="text-2xl font-bold text-white tracking-tight">AI Access</h3>

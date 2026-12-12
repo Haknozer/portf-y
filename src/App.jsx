@@ -246,7 +246,7 @@ function PortfolioContent() {
   // Opsiyonel: GitHub Personal Access Token (rate limit'i artırmak için)
   // Token oluşturmak için: https://github.com/settings/tokens
   // Sadece 'public_repo' scope'u yeterli
-  const githubToken = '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' // Token'ınızı buraya yazın (opsiyonel)
+  const githubToken = '' // Token koda yazılmaz: tarayıcıya giden kodda herkes görebilir
 
   useEffect(() => {
     const fetchRepos = async () => {
